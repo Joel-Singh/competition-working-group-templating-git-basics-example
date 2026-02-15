@@ -17,4 +17,6 @@ for i in range(len(file_contents)):
     content = content.replace("{footer}", footer)
     file_contents[i] = (name, content)
 
-print(file_contents)
+for name, content in file_contents:
+    with open("./out/" + name, "w") as file_object:
+        file_object.write(content)
