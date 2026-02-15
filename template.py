@@ -1,10 +1,10 @@
-file_names = ["./src/chips-and-salsa.html",
-         "./src/enchiladas.html", "./src/index.html"]
+file_names = ["chips-and-salsa.html",
+         "enchiladas.html", "index.html"]
 
 file_contents = []
 
 for file_name in file_names:
-    with open(file_name, 'r') as file:
+    with open("./src/" + file_name, 'r') as file:
         content = file.read()
         file_contents.append((file_name, content))
 
